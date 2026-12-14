@@ -59,3 +59,7 @@ This is currently an idea I'm researching and planning, not a launched product.
 ## Goals
 
 I'm working towards becoming an advanced robotics engineer and building a strong portfolio at the intersection of robotics, machine learning, and software infrastructure.
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/piyush-yadav-2019a7455/
