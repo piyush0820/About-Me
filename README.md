@@ -24,8 +24,6 @@ This is currently an idea I'm researching and planning, not a launched product.
 
 - **Languages:** Python, Java, JavaScript, HTML, CSS, SQL
 - **Developing:** C++
-- **Web and backend:** React, Node.js, Express.js, MongoDB
-- **Computer science:** Data structures, Algorithms, Database management systems (DBMS)
 - **Tools:** Jupyter Notebook, Visual Studio Code, Git and GitHub
 
 **Libraries**
