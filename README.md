@@ -59,8 +59,6 @@ This is currently an idea I'm researching and planning, not a launched product.
 
 **BSc Computer Science — BITS Pilani**
 
-Coursework includes Algorithm Design, Computer Systems and Performance, and Web Programming.
-
 ## Goals
 
 I'm working towards becoming an advanced robotics engineer and building a strong portfolio at the intersection of robotics, machine learning, and software infrastructure.
