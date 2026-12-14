@@ -14,11 +14,16 @@ This is currently an idea I'm researching and planning, not a launched product.
 
 ## Currently learning
 
+Following a structured robotics engineering roadmap, I am currently learning:
+
 - Advanced machine learning and statistical model evaluation
-- Leakage-safe machine learning pipelines
-- Probability calibration and decision thresholds
-- Nested cross-validation and honest performance estimation
-- Robotics software foundations, including the ROS 2 ecosystem and simulation-based testing
+- Mathematics for robotics: linear algebra, calculus, probability, and optimization
+- Robotics foundations: coordinate frames, kinematics, dynamics, and feedback control
+- State estimation, sensor fusion, SLAM, and motion planning
+- ROS 2, simulation-based testing, and computer vision
+- Leakage-safe machine learning pipelines, probability calibration, and nested cross-validation
+
+These are learning areas, not claimed areas of expertise.
 
 ## Technical skills
 
