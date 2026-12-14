@@ -1,6 +1,6 @@
 # Hi, I'm Piyush Yadav
 
-I'm a BSc Computer Science student at BITS Pilani and a robotics engineer learning artificial intelligence and machine learning, with a long-term goal of building advanced, reliable robotic systems.
+I'm a BSc Computer Science student at BITS Pilani and an aspiring robotics and machine learning engineer learning artificial intelligence and machine learning, with a long-term goal of building advanced, reliable robotic systems.
 
 I'm currently studying advanced machine learning — including dimensionality reduction, support vector machines, model calibration, cost-sensitive decision-making, and rigorous model evaluation — and exploring how these ideas connect with robotics software infrastructure.
 
