@@ -1,0 +1,66 @@
+# Hi, I'm Piyush Yadav
+
+I'm a BSc Computer Science student at BITS Pilani and an aspiring robotics engineer learning artificial intelligence and machine learning, with a long-term goal of building advanced, reliable robotic systems.
+
+I'm currently studying advanced machine learning — including dimensionality reduction, support vector machines, model calibration, cost-sensitive decision-making, and rigorous model evaluation — and exploring how these ideas connect with robotics software infrastructure.
+
+## What I'm exploring
+
+**SkillCheck — robot skill verification infrastructure (concept stage)**
+
+I'm exploring a platform concept for verifying robot software skills before deployment: checking skill packages and dependencies, testing them in simulation, and producing reproducible evidence that a skill works safely and reliably.
+
+This is currently an idea I'm researching and planning, not a launched product.
+
+## Currently learning
+
+- Advanced machine learning and statistical model evaluation
+- Leakage-safe machine learning pipelines
+- Probability calibration and decision thresholds
+- Nested cross-validation and honest performance estimation
+- Robotics software foundations, including the ROS 2 ecosystem and simulation-based testing
+
+## Technical skills
+
+**Languages and tools**
+
+- Python
+- Jupyter Notebook
+- Visual Studio Code
+- Git and GitHub
+
+**Libraries**
+
+- NumPy
+- pandas
+- SciPy
+- scikit-learn
+- Matplotlib
+
+**Machine learning**
+
+- Principal component analysis (PCA)
+- Support vector machines (linear and RBF kernels)
+- Random forests
+- Cross-validation and hyperparameter tuning
+- ROC AUC and Brier score
+- Probability calibration
+- Cost-sensitive classification
+
+## Interests
+
+- Robotics and robot software infrastructure
+- Simulation-based testing and verification
+- Applied machine learning for real-world decision-making
+- Reliable model evaluation and avoiding data leakage
+- Robotics startups and building practical products
+
+## Education
+
+**BSc Computer Science — BITS Pilani**
+
+Coursework includes Algorithm Design, Computer Systems and Performance, and Web Programming.
+
+## Goals
+
+I'm working towards becoming an advanced robotics engineer and building a strong portfolio at the intersection of robotics, machine learning, and software infrastructure.
