@@ -7,37 +7,34 @@
 
 ---
 
-## 🚀 My 120-Week Robotics Engineering Roadmap
+## 🛠️ My Skills
 
-This is my structured learning journey. Each phase below is a stage I am working through — topics are learning goals and milestones, not claimed expertise.
+### 💻 Programming & Tools
+Python · C++ · Git · Linux · Data Structures & Algorithms (DSA)
 
-### 01 · Programming, Mathematics & Tools
-**Focus:** Python fundamentals, Git, Linux, basic DSA, algebra, calculus, vectors, matrices, and introductory electronics.
-**Milestone:** Write tested Python programs, solve basic algorithmic problems, and implement mathematical operations.
+### 📐 Mathematics
+Algebra · Calculus · Vectors · Matrices · Probability · Differential Equations · Optimisation
 
-### 02 · Weeks 13–24 — C++, Electronics & Physical Computing
-**Focus:** C++, DSA, probability, differential equations, microcontrollers, sensors, motors, CAD fundamentals, and control basics.
-**Milestone:** Build a sensor-equipped mobile robot and control its motors reliably.
+### 🔌 Electronics & Physical Computing
+Electronics · Microcontrollers · Sensors · Motors · CAD · Control Systems
 
-### 03 · Weeks 25–40 — Robotics Mathematics & ROS 2
-**Focus:** Kinematics, transformations, quaternions, Jacobians, robot dynamics, feedback control, ROS 2 nodes, TF2, URDF, and simulation.
-**Milestone:** Simulate and control a robot arm and mobile robot using ROS 2.
+### 🦾 Robotics Core
+Kinematics · Transformations · Quaternions · Jacobians · Robot Dynamics · Inverse Dynamics · Feedback Control · State Estimation
 
-### 04 · Weeks 41–60 — Perception, Estimation & Navigation
-**Focus:** OpenCV, point clouds, Kalman filters, sensor fusion, SLAM, localisation, path planning, collision checking, and autonomous navigation.
-**Milestone:** A robot navigates an unfamiliar mapped environment and reports localisation uncertainty.
+### 🤖 ROS 2 & Simulation
+ROS 2 · TF2 · URDF · Simulation · MoveIt 2
 
-### 05 · Weeks 61–80 — Machine Learning & Computer Vision
-**Focus:** Classical ML, deep learning, PyTorch, CNNs, transformers, object detection, segmentation, 3D perception, and model deployment.
-**Milestone:** A robot perceives objects and uses its perception output in a real or simulated task.
+### 👁️ Perception, Estimation & Navigation
+OpenCV · Point Clouds · Kalman Filters · Sensor Fusion · SLAM · Localisation · Path Planning · Collision Checking · Autonomous Navigation · Trajectory Generation
 
-### 06 · Weeks 81–100 — Advanced Planning & Manipulation
-**Focus:** Inverse dynamics, optimisation, trajectory generation, MoveIt 2, grasp planning, force control, task planning, and state estimation.
-**Milestone:** Complete an object-manipulation task with collision avoidance and recovery behaviours.
+### 🧠 Machine Learning & Computer Vision
+Classical Machine Learning · Deep Learning · PyTorch · CNNs · Transformers · Object Detection · Segmentation · 3D Perception · Model Deployment
 
-### 07 · Weeks 101–120 — Robot Learning & Advanced Autonomy
-**Focus:** Reinforcement learning, imitation learning, domain randomization, sim-to-real transfer, embodied AI, and learned manipulation.
-**Milestone:** Train, evaluate, and compare a learned policy against a conventional baseline.
+### 🦿 Manipulation
+Grasp Planning · Force Control · Task Planning
+
+### 🚀 Robot Learning & Autonomy
+Reinforcement Learning · Imitation Learning · Domain Randomization · Sim-to-Real Transfer · Embodied AI · Learned Manipulation
 
 ---
 
