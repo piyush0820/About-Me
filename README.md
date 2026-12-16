@@ -1,70 +1,59 @@
-# Hi, I'm Piyush Yadav
+# 👋 Hi, I'm Piyush Yadav
 
-I'm a BSc Computer Science student at BITS Pilani and an aspiring robotics and machine learning engineer learning artificial intelligence and machine learning, with a long-term goal of building advanced, reliable robotic systems.
+## 🤖 Aspiring Robotics & Machine Learning Engineer
+### 🎓 BSc Computer Science — BITS Pilani
 
-I'm currently studying advanced machine learning — including dimensionality reduction, support vector machines, model calibration, cost-sensitive decision-making, and rigorous model evaluation — and exploring how these ideas connect with robotics software infrastructure.
+> Building towards advanced robotics, one verified skill at a time.
 
-## What I'm exploring
+---
 
-**SkillCheck — robot skill verification infrastructure (concept stage)**
+## 🚀 My 120-Week Robotics Engineering Roadmap
 
-I'm exploring a platform concept for verifying robot software skills before deployment: checking skill packages and dependencies, testing them in simulation, and producing reproducible evidence that a skill works safely and reliably.
+This is my structured learning journey. Each phase below is a stage I am working through — topics are learning goals and milestones, not claimed expertise.
 
-This is currently an idea I'm researching and planning, not a launched product.
+### 01 · Programming, Mathematics & Tools
+**Focus:** Python fundamentals, Git, Linux, basic DSA, algebra, calculus, vectors, matrices, and introductory electronics.
+**Milestone:** Write tested Python programs, solve basic algorithmic problems, and implement mathematical operations.
 
-## Currently learning
+### 02 · Weeks 13–24 — C++, Electronics & Physical Computing
+**Focus:** C++, DSA, probability, differential equations, microcontrollers, sensors, motors, CAD fundamentals, and control basics.
+**Milestone:** Build a sensor-equipped mobile robot and control its motors reliably.
 
-Following a structured robotics engineering roadmap, I am currently learning:
+### 03 · Weeks 25–40 — Robotics Mathematics & ROS 2
+**Focus:** Kinematics, transformations, quaternions, Jacobians, robot dynamics, feedback control, ROS 2 nodes, TF2, URDF, and simulation.
+**Milestone:** Simulate and control a robot arm and mobile robot using ROS 2.
 
-- Advanced machine learning and statistical model evaluation
-- Mathematics for robotics: linear algebra, calculus, probability, and optimization
-- Robotics foundations: coordinate frames, kinematics, dynamics, and feedback control
-- State estimation, sensor fusion, SLAM, and motion planning
-- ROS 2, simulation-based testing, and computer vision
-- Leakage-safe machine learning pipelines, probability calibration, and nested cross-validation
+### 04 · Weeks 41–60 — Perception, Estimation & Navigation
+**Focus:** OpenCV, point clouds, Kalman filters, sensor fusion, SLAM, localisation, path planning, collision checking, and autonomous navigation.
+**Milestone:** A robot navigates an unfamiliar mapped environment and reports localisation uncertainty.
 
-These are learning areas, not claimed areas of expertise.
+### 05 · Weeks 61–80 — Machine Learning & Computer Vision
+**Focus:** Classical ML, deep learning, PyTorch, CNNs, transformers, object detection, segmentation, 3D perception, and model deployment.
+**Milestone:** A robot perceives objects and uses its perception output in a real or simulated task.
 
-## Technical skills
+### 06 · Weeks 81–100 — Advanced Planning & Manipulation
+**Focus:** Inverse dynamics, optimisation, trajectory generation, MoveIt 2, grasp planning, force control, task planning, and state estimation.
+**Milestone:** Complete an object-manipulation task with collision avoidance and recovery behaviours.
 
-- **Languages:** Python, Java, JavaScript, HTML, CSS, SQL
-- **Developing:** C++
-- **Tools:** Jupyter Notebook, Visual Studio Code, Git and GitHub
+### 07 · Weeks 101–120 — Robot Learning & Advanced Autonomy
+**Focus:** Reinforcement learning, imitation learning, domain randomization, sim-to-real transfer, embodied AI, and learned manipulation.
+**Milestone:** Train, evaluate, and compare a learned policy against a conventional baseline.
 
-**Libraries**
+---
 
-- NumPy
-- pandas
-- SciPy
-- scikit-learn
-- Matplotlib
+## 📄 Research Proposal — SkillCheck
 
-**Machine learning**
+**SkillCheck: A Simulation-Based Verification Infrastructure for Reusable Robot Skills**
 
-- Principal component analysis (PCA)
-- Support vector machines (linear and RBF kernels)
-- Random forests
-- Cross-validation and hyperparameter tuning
-- ROC AUC and Brier score
-- Probability calibration
-- Cost-sensitive classification
+A concept-stage research proposal on checking reusable ROS 2 robot skills through simulation-based testing before deployment — with non-compensatory safety gates, so a safety failure can never be hidden by averaging.
 
-## Interests
+📎 **Read the paper:** [SkillCheck Research Proposal (PDF)](./SkillCheck-Research-Proposal-Piyush-Yadav.pdf)
 
-- Robotics and robot software infrastructure
-- Simulation-based testing and verification
-- Applied machine learning for real-world decision-making
-- Reliable model evaluation and avoiding data leakage
-- Robotics startups and building practical products
+*SkillCheck is a concept at research and planning stage — not a built or launched product.*
 
-## Education
+---
 
-**BSc Computer Science — BITS Pilani**
+## 🔗 Connect With Me
 
-## Goals
-
-I'm working towards becoming an advanced robotics engineer and building a strong portfolio at the intersection of robotics, machine learning, and software infrastructure.
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/piyush-yadav-2019a7455/
+- 💼 LinkedIn: https://www.linkedin.com/in/piyush-yadav-2019a7455/
+- 🐙 GitHub: https://github.com/piyush0820/About-Me
