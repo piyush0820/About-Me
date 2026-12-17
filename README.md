@@ -38,15 +38,26 @@ Reinforcement Learning · Imitation Learning · Domain Randomization · Sim-to-R
 
 ---
 
-## 📄 Research Proposal — SkillCheck
+## 🚀 Building Usul — Robot Skills Infrastructure
 
-**SkillCheck: A Simulation-Based Verification Infrastructure for Reusable Robot Skills**
+I am building **Usul**, a proposed software-infrastructure platform for reusable robot skills. Usul is the foundations for reusable robot intelligence: it helps robotics teams package, simulate, verify, compare, and eventually distribute reusable ROS 2 robot skills with transparent, reproducible evidence.
 
-A concept-stage research proposal on checking reusable ROS 2 robot skills through simulation-based testing before deployment — with non-compensatory safety gates, so a safety failure can never be hidden by averaging.
+Robot skills cannot be assumed to work on every robot — kinematics, sensors, actuators, frames, control interfaces, compute, and ROS 2 configurations differ. Usul makes compatibility explicit and evidence-based, so a skill record shows exactly what was tested, on which configuration, and with what result.
 
-📎 **Read the paper:** [SkillCheck Research Proposal (PDF)](./SkillCheck-Research-Proposal-Piyush-Yadav.pdf)
+### 🧩 The Usul Platform
+- **Usul Verify** — test skill packages against defined checks and simulation scenarios, producing traceable evidence reports.
+- **Usul Sim** — manage repeatable simulator jobs and environment variants.
+- **Usul Hub** — publish, discover, version, and license reusable skills with compatibility evidence.
+- **Usul Studio** — create and manage skill projects and packages.
 
-*SkillCheck is a concept at research and planning stage — not a built or launched product.*
+### ✅ SkillCheck — A Function of Usul
+**SkillCheck is not a separate product. It is the verification function/component of Usul** — the part that checks reusable ROS 2 robot skills through simulation-based testing before deployment, using non-compensatory safety gates so a safety failure can never be hidden by averaging. Verification is evidence under declared conditions, not safety certification.
+
+📎 **Read the papers:**
+- [Usul Research Paper (PDF)](./Usul-Research-Paper-Piyush-Yadav.pdf)
+- [SkillCheck Research Proposal (PDF)](./SkillCheck-Research-Proposal-Piyush-Yadav.pdf)
+
+*Usul is a startup concept at research and planning stage — not a launched product.*
 
 ---
 
