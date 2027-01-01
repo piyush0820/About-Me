@@ -56,7 +56,7 @@ Robot skills cannot be assumed to work on every robot — kinematics, sensors, a
 RoboSkill is a startup concept at research and planning stage, not a launched product.
 
 📎 **Read the papers:**
-- [RoboSkill Research Paper (PDF)](./Usul-Research-Paper-Piyush-Yadav.pdf)
+- [RoboSkill Research Paper (PDF)](./RoboSkill-Research-Paper-Piyush-Yadav.pdf)
 - [SkillCheck Research Proposal (PDF)](./SkillCheck-Research-Proposal-Piyush-Yadav.pdf)
 
 ---
